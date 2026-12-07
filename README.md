@@ -4,6 +4,7 @@ A fork of the UsadventureMap interactive map for people to use since the origina
 
 [kraftaffix.github.io/imouto-map](https://kraftaffix.github.io/imouto-map/)
 
+update 12/7/2026 - not maintaining as of now, fork this if you want, might come back tho lol
 update 11/13/2026 - added more scorching area 
 
 ---
